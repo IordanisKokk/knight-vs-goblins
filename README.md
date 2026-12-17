@@ -1,4 +1,4 @@
-# knights-vs-zombies
+# knight-vs-goblins
 
 A Python research project whose long-term goal is a turn-based, grid-based game
 environment for experimentally comparing traditional reinforcement learning
@@ -45,7 +45,7 @@ and uv 0.10.8. CI uses `--locked` to reject a stale lockfile.
 .python-version                  # uv's Python 3.12 selection
 pyproject.toml                   # Package metadata, dependencies, tool settings
 README.md                       # Research objective and development instructions
-src/knights_vs_zombies/__init__.py # Importable package; no game implementation
+src/knight_vs_goblins/__init__.py # Importable package; no game implementation
 tests/test_package.py            # Package import smoke test
 uv.lock                         # Resolved dependency versions
 ```

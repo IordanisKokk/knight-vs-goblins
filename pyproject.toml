@@ -1,5 +1,5 @@
 [project]
-name = "knights-vs-zombies"
+name = "knight-vs-goblins"
 version = "0.1.0"
 description = "A research environment for comparing reinforcement learning and LLM agents."
 readme = "README.md"
